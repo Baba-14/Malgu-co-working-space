@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#f6f5f1">
+  <meta name="theme-color" content="#021c2a">
   <title>Malgu Coworking Space</title>
   <meta name="description" content="Desks, private offices, meeting rooms and event space.">
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
@@ -44,7 +44,7 @@
   <!-- Navigation -->
   <header class="nav" id="nav">
     <div class="nav-inner">
-      <a class="brand" href="#top" aria-label="Malgu Coworking Space home"><img src="assets/logo.svg" alt="Malgu Coworking Space" width="137" height="34"></a>
+      <a class="brand" href="#top" aria-label="Malgu Coworking Space home"><img class="logo-white" src="assets/logo-white.svg" alt="Malgu Coworking Space" width="145" height="36"><img class="logo-color" src="assets/logo.svg" alt="" width="145" height="36"></a>
       <nav class="nav-links" aria-label="Main">
         <a href="#spaces">Spaces</a>
         <a href="#included">Included</a>
@@ -75,8 +75,8 @@
         <img class="hero-img" src="assets/img/hero.jpg" alt="Warm co-working hall with a reception desk, lounge, rattan pendant lights and planter desks" fetchpriority="high">
         <div class="hero-shade" aria-hidden="true"></div>
         <div class="hero-copy">
-          <h1 class="reveal">A calmer place<br>to do great work.</h1>
-          <div class="hero-actions reveal">
+          <h1 class="hero-title"><span class="line"><span>A calmer place</span></span><span class="line"><span>to do <span class="accent">great work.</span></span></span></h1>
+          <div class="hero-actions">
             <a class="btn btn-primary" href="#visit">Book a tour</a>
             <a class="btn btn-glass" href="#pricing">See pricing</a>
           </div>
@@ -91,10 +91,10 @@
 
     <!-- Bento -->
     <section class="wrap bento" aria-label="Overview">
-      <a class="tile reveal" href="#spaces">
-        <span class="tag">Desks</span>
+      <a class="tile tile-sun reveal" href="#spaces">
+        <span class="tag tag-dark">Desks</span>
         <h3>From a day<br>to a year.</h3>
-        <span class="round"><svg class="icon"><use href="#i-arrow"/></svg></span>
+        <span class="round round-light"><svg class="icon"><use href="#i-arrow"/></svg></span>
         <img src="assets/img/desk-focus.jpg" alt="Woman working at a desktop computer in a bright office" loading="lazy">
       </a>
       <a class="tile tile-lime reveal" href="#visit">
@@ -105,10 +105,10 @@
         <h3>Good people<br>down the hall.</h3>
         <span class="round round-light"><svg class="icon"><use href="#i-arrow"/></svg></span>
       </a>
-      <a class="tile reveal" href="#spaces">
-        <span class="tag">Rooms</span>
+      <a class="tile tile-sun reveal" href="#spaces">
+        <span class="tag tag-dark">Rooms</span>
         <h3>Meet, pitch,<br>present.</h3>
-        <span class="round"><svg class="icon"><use href="#i-arrow"/></svg></span>
+        <span class="round round-light"><svg class="icon"><use href="#i-arrow"/></svg></span>
         <img src="assets/img/team.jpg" style="object-position: 50% 22%" alt="Young team reviewing work together on a laptop" loading="lazy">
       </a>
     </section>
@@ -118,7 +118,7 @@
       <div class="wrap">
         <header class="head reveal">
           <span class="eyebrow">Spaces</span>
-          <h2>Pick your space.</h2>
+          <h2>Pick your <span class="accent">space.</span></h2>
         </header>
         <div class="spaces">
           <a class="space reveal" href="#visit" data-need="Desk">
@@ -147,7 +147,7 @@
         <div class="dark-glow" aria-hidden="true"></div>
         <header class="head head-left">
           <span class="eyebrow eyebrow-dark">Included</span>
-          <h2>Everything you need.<br><span class="dim">Nothing you don't.</span></h2>
+          <h2>Everything you need.<br><span class="accent">Nothing you don't.</span></h2>
         </header>
         <ul class="perks">
           <li><svg class="icon"><use href="#i-wifi"/></svg>Fibre Wi-Fi</li>
@@ -173,7 +173,7 @@
       <div class="wrap">
         <header class="head reveal">
           <span class="eyebrow">Pricing</span>
-          <h2>Simple pricing.</h2>
+          <h2>Simple <span class="accent">pricing.</span></h2>
         </header>
         <div class="plans">
           <article class="plan reveal">
@@ -221,7 +221,7 @@
       <div class="visit reveal">
         <form class="visit-form" id="visitForm" novalidate>
           <span class="eyebrow">Visit</span>
-          <h2>Come see it.</h2>
+          <h2>Come <span class="accent">see it.</span></h2>
           <fieldset class="seg" aria-label="I'm interested in">
             <label><input type="radio" name="need" value="Desk" checked><span>Desk</span></label>
             <label><input type="radio" name="need" value="Private office"><span>Office</span></label>
@@ -253,7 +253,7 @@
       <div class="wrap wrap-narrow">
         <header class="head reveal">
           <span class="eyebrow">FAQ</span>
-          <h2>Questions.</h2>
+          <h2>Good <span class="accent">questions.</span></h2>
         </header>
         <div class="faq reveal">
           <details>
@@ -282,9 +282,13 @@
   </main>
 
   <footer class="footer">
+    <div class="wrap footer-cta reveal">
+      <h2>Your desk is <span class="accent">waiting.</span></h2>
+      <a class="btn btn-primary" href="#visit">Book a tour <svg class="icon"><use href="#i-right"/></svg></a>
+    </div>
     <div class="wrap footer-inner">
       <div class="footer-brand">
-        <a class="brand" href="#top"><img src="assets/logo.svg" alt="Malgu Coworking Space" width="161" height="40"></a>
+        <a class="brand" href="#top"><img src="assets/logo-white.svg" alt="Malgu Coworking Space" width="177" height="44"></a>
         <a class="footer-mail" href="mailto:hello@malgu.space">hello@malgu.space</a>
       </div>
       <nav class="footer-links" aria-label="Footer">

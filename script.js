@@ -5,11 +5,29 @@ const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
 const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-// Nav: firmer glass once the page scrolls
+// Nav: dark glass over the hero, light glass over the page
 const nav = $('#nav');
-const onScroll = () => nav.classList.toggle('scrolled', scrollY > 12);
+const hero = document.querySelector('.hero-card');
+const onScroll = () => {
+  nav.classList.toggle('scrolled', scrollY > 12);
+  nav.classList.toggle('light', scrollY > hero.offsetHeight - 80);
+};
 addEventListener('scroll', onScroll, { passive: true });
 onScroll();
+
+// Hero: gentle parallax on the photo, copy fades as you scroll away
+if (!reduced) {
+  const heroImg = $('.hero-img');
+  const heroFade = [$('.hero-copy'), $('.hero-pills')];
+  let ticking = false;
+  const parallax = () => {
+    const y = Math.min(scrollY, hero.offsetHeight);
+    heroImg.style.translate = `0 ${y * 0.3}px`;
+    heroFade.forEach((el) => { el.style.opacity = Math.max(0, 1 - y / (hero.offsetHeight * 0.6)); });
+    ticking = false;
+  };
+  addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(parallax); } }, { passive: true });
+}
 
 // Mobile menu sheet
 const toggle = $('#navToggle');
