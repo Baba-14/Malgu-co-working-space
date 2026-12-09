@@ -1,5 +1,8 @@
-// Malgu Space — small, dependency-free interactions.
-const CONTACT_EMAIL = 'hello@malgu.space'; // TODO: replace with the real address
+// Malgu Co-working Space — small, dependency-free interactions.
+const WHATSAPP = '233543212835'; // registrations are sent to this WhatsApp number
+// Google Sheet: paste the Apps Script web-app URL here (see google-sheet/SETUP.md).
+// When set, every registration is saved to the sheet before WhatsApp opens.
+const SHEET_ENDPOINT = '';
 
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
@@ -7,7 +10,7 @@ const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 // Nav: dark glass over the hero, light glass over the page
 const nav = $('#nav');
-const hero = document.querySelector('.hero-card');
+const hero = $('.hero-card');
 const onScroll = () => {
   nav.classList.toggle('scrolled', scrollY > 12);
   nav.classList.toggle('light', scrollY > hero.offsetHeight - 80);
@@ -18,7 +21,7 @@ onScroll();
 // Hero: gentle parallax on the photo, copy fades as you scroll away
 if (!reduced) {
   const heroImg = $('.hero-img');
-  const heroFade = [$('.hero-copy'), $('.hero-pills')];
+  const heroFade = [$('.hero-copy'), $('.hero-pills')].filter(Boolean);
   let ticking = false;
   const parallax = () => {
     const y = Math.min(scrollY, hero.offsetHeight);
@@ -51,75 +54,74 @@ $$('.reveal').forEach((el, i) => {
   io.observe(el);
 });
 
-// Active nav link
+// Active nav link: the section in view, or the current page when no section is
+const page = document.body.dataset.page;
 const links = $$('.nav-links a');
-const spy = new IntersectionObserver((entries) => {
-  entries.forEach((e) => {
-    if (!e.isIntersecting) return;
-    links.forEach((a) => a.classList.toggle('active', a.getAttribute('href') === `#${e.target.id}`));
-  });
-}, { rootMargin: '-45% 0px -50% 0px' });
-['spaces', 'included', 'pricing', 'faq'].forEach((id) => spy.observe(document.getElementById(id)));
-
-// Count-up stats
-const counters = new IntersectionObserver((entries) => {
-  entries.forEach(({ isIntersecting, target }) => {
-    if (!isIntersecting) return;
-    counters.unobserve(target);
-    const end = +target.dataset.count;
-    const suffix = target.dataset.suffix || '';
-    if (reduced) return;
-    const t0 = performance.now();
-    const tick = (t) => {
-      const p = Math.min((t - t0) / 1200, 1);
-      target.textContent = Math.round(end * (1 - Math.pow(1 - p, 3))) + suffix;
-      if (p < 1) requestAnimationFrame(tick);
-    };
-    requestAnimationFrame(tick);
-  });
-}, { threshold: 0.6 });
-$$('[data-count]').forEach((el) => counters.observe(el));
-
-// Any "data-need" link preselects the tour form choice
-const form = $('#visitForm');
-const choose = (need) => {
-  const map = { 'Day pass': 'Desk', 'Flex desk': 'Desk', 'Fixed desk': 'Desk' };
-  const value = map[need] || need;
-  const radio = form.querySelector(`input[name="need"][value="${value}"]`);
-  if (radio) radio.checked = true;
-  form.dataset.plan = need;
+const here = (a) => new URL(a.href).pathname === location.pathname;
+const sectionLinks = links.filter((a) => here(a) && a.hash && $(a.hash));
+const pageLink = links.find((a) => a.dataset.page === page);
+const visible = new Set();
+const mark = () => {
+  const id = [...visible].pop();
+  links.forEach((a) => a.classList.toggle('active', id ? a.hash === `#${id}` : a === pageLink));
 };
-$$('[data-need]').forEach((el) => el.addEventListener('click', () => choose(el.dataset.need)));
+const spy = new IntersectionObserver((entries) => {
+  entries.forEach((e) => (e.isIntersecting ? visible.add(e.target.id) : visible.delete(e.target.id)));
+  mark();
+}, { rootMargin: '-45% 0px -50% 0px' });
+sectionLinks.forEach((a) => spy.observe($(a.hash)));
+mark();
 
-// Tour request → opens the visitor's email app, prefilled
+// Toast
 const toast = $('#toast');
 const showToast = (msg) => {
   toast.textContent = msg;
   toast.classList.add('show');
   clearTimeout(showToast.t);
-  showToast.t = setTimeout(() => toast.classList.remove('show'), 3200);
+  showToast.t = setTimeout(() => toast.classList.remove('show'), 3600);
 };
-form.addEventListener('submit', (e) => {
-  e.preventDefault();
+
+// Registration form (register page) → WhatsApp message
+const form = $('#registerForm');
+if (form) {
+  // register.html?package=Daily preselects the package
+  const pkg = new URLSearchParams(location.search).get('package');
+  const radio = pkg && form.querySelector(`input[name="package"][value="${CSS.escape(pkg)}"]`);
+  if (radio) radio.checked = true;
+
   const err = $('#formError');
-  const fields = ['name', 'email'].map((n) => form.elements[n]);
-  fields.forEach((f) => f.setAttribute('aria-invalid', !f.checkValidity()));
-  const bad = fields.find((f) => !f.checkValidity());
-  if (bad) {
-    err.textContent = bad.name === 'email' && bad.value ? 'Check your email address.' : 'Add your name and email.';
+  const fail = (msg, field) => {
+    err.textContent = msg;
     err.hidden = false;
-    bad.focus();
-    return;
-  }
-  err.hidden = true;
-  const d = Object.fromEntries(new FormData(form));
-  const plan = form.dataset.plan && form.dataset.plan !== d.need ? ` (${form.dataset.plan})` : '';
-  const body = [
-    `Name: ${d.name}`, `Email: ${d.email}`, d.phone && `Phone: ${d.phone}`,
-    `Interested in: ${d.need}${plan}`, d.date && `Preferred day: ${d.date}`,
-  ].filter(Boolean).join('\n');
-  location.href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(`Tour request — ${d.need}`)}&body=${encodeURIComponent(body)}`;
-  showToast('Opening your email app…');
-});
+    if (field) { field.setAttribute('aria-invalid', 'true'); field.focus(); }
+  };
+  form.addEventListener('input', (e) => e.target.removeAttribute('aria-invalid'));
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const { name, email, phone } = form.elements;
+    if (!name.value.trim()) return fail('Add your full name.', name);
+    if (!email.value.trim() && !phone.value.trim()) return fail('Add an email or phone number.', email);
+    if (email.value && !email.checkValidity()) return fail('Check your email address.', email);
+    if (phone.value && phone.value.replace(/\D/g, '').length < 9) return fail('Check your phone number.', phone);
+    err.hidden = true;
+
+    const d = Object.fromEntries(new FormData(form));
+    const rows = [
+      ['Name', d.name], ['Email', d.email], ['Phone', d.phone], ['I am a', d.category],
+      ['How often', d.frequency], ['Package', d.package], ['Biggest challenge', d.challenge],
+      ['Malgu updates', d.consent ? 'Yes' : 'No'],
+    ].filter(([, v]) => v);
+    if (SHEET_ENDPOINT) {
+      // Fire-and-forget: keepalive lets it finish even if the page loses focus to WhatsApp
+      fetch(SHEET_ENDPOINT, { method: 'POST', mode: 'no-cors', keepalive: true, body: new URLSearchParams(Object.fromEntries(rows)) })
+        .catch(() => {});
+    }
+    const text = ["Hi Malgu! I'd like to register my interest.", '', ...rows.map(([k, v]) => `${k}: ${v.trim()}`)].join('\n');
+    const url = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(text)}`;
+    const win = window.open(url, '_blank');
+    if (win) win.opener = null; else location.href = url;
+    showToast('Opening WhatsApp… tap send to finish.');
+  });
+}
 
 $('#year').textContent = new Date().getFullYear();

@@ -4,9 +4,19 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#021c2a">
-  <title>Malgu Coworking Space</title>
-  <meta name="description" content="Desks, private offices, meeting rooms and event space.">
+  <title>Malgu Co-working Space · Tamale</title>
+  <meta name="description" content="A productive workspace in Tamale with reliable internet, steady power and a quiet, comfortable place to get things done.">
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <!-- Link previews (WhatsApp, Facebook, LinkedIn). TODO: once the site has a domain, make og:image and og:url full addresses, e.g. https://yourdomain.com/assets/og.jpg -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Malgu Co-working Space">
+  <meta property="og:title" content="Malgu Co-working Space · Tamale">
+  <meta property="og:description" content="Reliable internet, steady power and a quiet place to work in Tamale. From GH₵30 an hour.">
+  <meta property="og:image" content="assets/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_GH">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
@@ -14,7 +24,7 @@
   <script>document.documentElement.classList.add('js')</script>
   <script src="script.js" defer></script>
 </head>
-<body>
+<body data-page="home">
   <svg class="sprite" aria-hidden="true">
     <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
     <symbol id="i-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
@@ -26,32 +36,43 @@
     <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></symbol>
     <symbol id="i-coffee" viewBox="0 0 24 24"><path d="M4 8h13v5a6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6zM17 10h1.5a2.5 2.5 0 0 1 0 5H17M8 2.5v2.5M12 2.5v2.5"/></symbol>
     <symbol id="i-print" viewBox="0 0 24 24"><path d="M7 9V3h10v6M7 17H5a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-2"/><rect x="7" y="14" width="10" height="7" rx="1"/></symbol>
-    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="10.5" width="16" height="10.5" rx="2.5"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5"/></symbol>
+    <symbol id="i-snow" viewBox="0 0 24 24"><path d="M12 2v20M4 7l16 10M20 7 4 17M9 4l3 2 3-2M9 20l3-2 3 2"/></symbol>
+    <symbol id="i-quiet" viewBox="0 0 24 24"><path d="M11 5 6 9H3v6h3l5 4zM16 9l5 6M21 9l-5 6"/></symbol>
     <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></symbol>
     <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
     <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14.5a6.5 6.5 0 0 1 3.5 5.5"/></symbol>
+    <symbol id="i-handshake" viewBox="0 0 24 24"><path d="m11 17 2 2a1.4 1.4 0 0 0 2-2M14 14l2.5 2.5a1.4 1.4 0 0 0 2-2L15 11M3 13l4-4 3 1 3-3 6 6-2 2M7 9 3 13l5 5 1.5-1.5"/></symbol>
+    <symbol id="i-tag" viewBox="0 0 24 24"><path d="M3 12V4a1 1 0 0 1 1-1h8l9 9-9 9z"/><circle cx="7.5" cy="7.5" r="1.2"/></symbol>
     <symbol id="i-desk" viewBox="0 0 24 24"><path d="M3 9h18M5 9v11M19 9v11M9 9v5h6V9"/><rect x="8" y="3" width="8" height="6" rx="1"/></symbol>
-    <symbol id="i-door" viewBox="0 0 24 24"><path d="M5 21V4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17M3 21h18"/><circle cx="15" cy="12" r=".8"/></symbol>
     <symbol id="i-screen" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></symbol>
-    <symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 3 1.6 4.6L18 9l-4.4 1.4L12 15l-1.6-4.6L6 9l4.4-1.4Z"/><path d="m18.5 14.5.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8Z"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-4.5v-6h-5v6H5a1 1 0 0 1-1-1z"/></symbol>
+    <symbol id="i-laptop" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="10" rx="1.5"/><path d="M2.5 19h19"/></symbol>
+    <symbol id="i-rocket" viewBox="0 0 24 24"><path d="M12 15c4-2 7-6 7-12-6 0-10 3-12 7zM7 10H4l3-3h4M14 17v3l3-3v-4M7 17l-2 2M9.5 14.5 6 18"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h14v15H6a2 2 0 0 0-2 2zM4 20a2 2 0 0 0 2 2h14v-4"/></symbol>
+    <symbol id="i-brief" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2.5"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></symbol>
     <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
     <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 3h3.5l1.8 4.5-2.3 1.4a11 11 0 0 0 5.1 5.1l1.4-2.3L19 13.5V17a2 2 0 0 1-2 2A14 14 0 0 1 3 5a2 2 0 0 1 2-2Z"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/></symbol>
+    <symbol id="i-fb" viewBox="0 0 24 24"><path d="M14 21v-8h3l.5-3.5H14V7.5c0-1 .4-1.8 1.9-1.8h1.7V2.6A20 20 0 0 0 15 2.4c-2.6 0-4.4 1.6-4.4 4.5v2.6H7.7V13h2.9v8"/></symbol>
     <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6"/></symbol>
-    <symbol id="i-x-logo" viewBox="0 0 24 24"><path d="M4 4l16 16M20 4 4 20"/></symbol>
     <symbol id="i-in" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 10.5V17M8 7.5v.01M12 17v-6.5M12 13.5a3 3 0 0 1 6 0V17"/></symbol>
+    <symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="5" r="2.5"/><path d="M8.5 19H16a3.5 3.5 0 0 0 0-7H8a3.5 3.5 0 0 1 0-7h7.5"/></symbol>
+    <symbol id="i-gift" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="5" rx="1"/><path d="M5 13v7a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-7M12 8v13M12 8S10.5 3 8 3a2.5 2.5 0 0 0 0 5M12 8s1.5-5 4-5a2.5 2.5 0 0 1 0 5"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></symbol>
   </svg>
 
   <!-- Navigation -->
   <header class="nav" id="nav">
     <div class="nav-inner">
-      <a class="brand" href="#top" aria-label="Malgu Coworking Space home"><img class="logo-white" src="assets/logo-white.svg" alt="Malgu Coworking Space" width="145" height="36"><img class="logo-color" src="assets/logo.svg" alt="" width="145" height="36"></a>
+      <a class="brand" href="index.html" aria-label="Malgu Co-working Space home"><img class="logo-white" src="assets/logo-white.svg" alt="Malgu Co-working Space" width="145" height="36"><img class="logo-color" src="assets/logo.svg" alt="" width="145" height="36"></a>
       <nav class="nav-links" aria-label="Main">
-        <a href="#spaces">Spaces</a>
-        <a href="#included">Included</a>
-        <a href="#pricing">Pricing</a>
-        <a href="#faq">FAQ</a>
+        <a href="index.html" data-page="home">Home</a>
+        <a href="register.html#about" data-page="about">About</a>
+        <a href="index.html#services">Services</a>
+        <a href="index.html#pricing">Pricing</a>
       </nav>
-      <a class="btn btn-primary btn-sm nav-cta" href="#visit">Book a tour</a>
+      <a class="btn btn-primary btn-sm nav-cta" href="register.html#register">Book seat</a>
       <button class="icon-btn nav-toggle" id="navToggle" aria-label="Menu" aria-expanded="false" aria-controls="sheet">
         <svg class="icon"><use href="#i-menu"/></svg>
       </button>
@@ -60,11 +81,11 @@
 
   <div class="sheet" id="sheet" hidden>
     <nav class="sheet-panel" aria-label="Mobile">
-      <a href="#spaces">Spaces</a>
-      <a href="#included">Included</a>
-      <a href="#pricing">Pricing</a>
-      <a href="#faq">FAQ</a>
-      <a class="btn btn-primary btn-block" href="#visit">Book a tour</a>
+      <a href="index.html">Home</a>
+      <a href="register.html#about">About</a>
+      <a href="index.html#services">Services</a>
+      <a href="index.html#pricing">Pricing</a>
+      <a class="btn btn-primary btn-block" href="register.html#register">Book seat</a>
     </nav>
   </div>
 
@@ -75,96 +96,63 @@
         <img class="hero-img" src="assets/img/hero.jpg" alt="Warm co-working hall with a reception desk, lounge, rattan pendant lights and planter desks" fetchpriority="high">
         <div class="hero-shade" aria-hidden="true"></div>
         <div class="hero-copy">
-          <h1 class="hero-title"><span class="line"><span>A calmer place</span></span><span class="line"><span>to do <span class="accent">great work.</span></span></span></h1>
+          <h1 class="hero-title"><span class="line"><span>Work happy.</span></span><span class="line"><span><span class="accent">Dream big.</span></span></span></h1>
+          <p class="hero-lede">A productive workspace for people building ideas, businesses and careers in Tamale.</p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#visit">Book a tour</a>
+            <a class="btn btn-primary" href="register.html#register">Book a seat</a>
             <a class="btn btn-glass" href="#pricing">See pricing</a>
           </div>
         </div>
         <ul class="hero-pills" aria-label="Highlights">
-          <li><svg class="icon"><use href="#i-wifi"/></svg>Fibre Wi-Fi</li>
-          <li><svg class="icon"><use href="#i-bolt"/></svg>Backup power</li>
-          <li><svg class="icon"><use href="#i-clock"/></svg>Open 7 days</li>
+          <li><svg class="icon"><use href="#i-wifi"/></svg>Reliable internet</li>
+          <li><svg class="icon"><use href="#i-bolt"/></svg>Consistent power</li>
+          <li><svg class="icon"><use href="#i-quiet"/></svg>Quiet &amp; comfortable</li>
         </ul>
       </div>
     </section>
 
-    <!-- Bento -->
-    <section class="wrap bento" aria-label="Overview">
-      <a class="tile tile-sun reveal" href="#spaces">
-        <span class="tag tag-dark">Desks</span>
-        <h3>From a day<br>to a year.</h3>
-        <span class="round round-light"><svg class="icon"><use href="#i-arrow"/></svg></span>
-        <img src="assets/img/desk-focus.jpg" alt="Woman working at a desktop computer in a bright office" loading="lazy">
-      </a>
-      <a class="tile tile-lime reveal" href="#visit">
-        <div class="cutout">
-          <img src="assets/img/community.jpg" alt="Four women laughing together on sofas in a lounge" loading="lazy">
-        </div>
-        <span class="tag tag-dark">Community</span>
-        <h3>Good people<br>down the hall.</h3>
-        <span class="round round-light"><svg class="icon"><use href="#i-arrow"/></svg></span>
-      </a>
-      <a class="tile tile-sun reveal" href="#spaces">
-        <span class="tag tag-dark">Rooms</span>
-        <h3>Meet, pitch,<br>present.</h3>
-        <span class="round round-light"><svg class="icon"><use href="#i-arrow"/></svg></span>
-        <img src="assets/img/team.jpg" style="object-position: 50% 22%" alt="Young team reviewing work together on a laptop" loading="lazy">
-      </a>
-    </section>
-
-    <!-- Spaces -->
-    <section class="section" id="spaces">
+    <!-- Problem -->
+    <section class="section problem" id="problem">
       <div class="wrap">
         <header class="head reveal">
-          <span class="eyebrow">Spaces</span>
-          <h2>Pick your <span class="accent">space.</span></h2>
+          <span class="eyebrow">The problem</span>
+          <h2 class="statement">Building something in Tamale shouldn't mean <span class="accent">fighting your workspace.</span></h2>
+          <p class="lede">Malgu is an affordable, reliable and comfortable place to focus, collaborate and reach your goals.</p>
         </header>
-        <div class="spaces">
-          <a class="space reveal" href="#visit" data-need="Desk">
-            <div class="space-img"><img src="assets/img/space-desk.jpg" alt="People working at shared wooden desks in an open office" loading="lazy"><span class="chip"><svg class="icon"><use href="#i-desk"/></svg></span></div>
-            <div class="space-foot"><div><h3>Desk</h3><small>Day · Week · Month</small></div><span class="round round-sm"><svg class="icon"><use href="#i-arrow"/></svg></span></div>
-          </a>
-          <a class="space reveal" href="#visit" data-need="Private office">
-            <div class="space-img"><img src="assets/img/space-office.jpg" alt="Three colleagues in a meeting at a desk" loading="lazy"><span class="chip"><svg class="icon"><use href="#i-door"/></svg></span></div>
-            <div class="space-foot"><div><h3>Private office</h3><small>Teams of 2–8</small></div><span class="round round-sm"><svg class="icon"><use href="#i-arrow"/></svg></span></div>
-          </a>
-          <a class="space reveal" href="#visit" data-need="Meeting room">
-            <div class="space-img"><img src="assets/img/space-meeting.jpg" alt="Meeting room with wooden slat walls and lime-green chairs" loading="lazy"><span class="chip"><svg class="icon"><use href="#i-screen"/></svg></span></div>
-            <div class="space-foot"><div><h3>Meeting room</h3><small>By the hour</small></div><span class="round round-sm"><svg class="icon"><use href="#i-arrow"/></svg></span></div>
-          </a>
-          <a class="space reveal" href="#visit" data-need="Event">
-            <div class="space-img"><img src="assets/img/space-events.jpg" alt="Panel discussion in a modern event room" loading="lazy"><span class="chip"><svg class="icon"><use href="#i-spark"/></svg></span></div>
-            <div class="space-foot"><div><h3>Events</h3><small>Workshops to launches</small></div><span class="round round-sm"><svg class="icon"><use href="#i-arrow"/></svg></span></div>
-          </a>
-        </div>
+        <ul class="fixes">
+          <li class="fix reveal"><s>Power cuts</s><span><svg class="icon"><use href="#i-bolt"/></svg>Backup power</span></li>
+          <li class="fix reveal"><s>Dropped internet</s><span><svg class="icon"><use href="#i-wifi"/></svg>Reliable connection</span></li>
+          <li class="fix reveal"><s>Noise &amp; heat</s><span><svg class="icon"><use href="#i-snow"/></svg>Quiet, cool rooms</span></li>
+          <li class="fix reveal"><s>Costly offices</s><span><svg class="icon"><use href="#i-tag"/></svg>From GH₵30</span></li>
+        </ul>
       </div>
     </section>
 
-    <!-- Included -->
-    <section class="wrap" id="included">
-      <div class="dark reveal">
-        <div class="dark-glow" aria-hidden="true"></div>
-        <header class="head head-left">
-          <span class="eyebrow eyebrow-dark">Included</span>
-          <h2>Everything you need.<br><span class="accent">Nothing you don't.</span></h2>
+    <!-- Services -->
+    <section class="section section-tight" id="services">
+      <div class="wrap">
+        <header class="head reveal">
+          <span class="eyebrow">Services</span>
+          <h2>Space to <span class="accent">get it done.</span></h2>
         </header>
-        <ul class="perks">
-          <li><svg class="icon"><use href="#i-wifi"/></svg>Fibre Wi-Fi</li>
-          <li><svg class="icon"><use href="#i-bolt"/></svg>Backup power</li>
-          <li><svg class="icon"><use href="#i-coffee"/></svg>Coffee &amp; tea</li>
-          <li><svg class="icon"><use href="#i-print"/></svg>Printing</li>
-          <li><svg class="icon"><use href="#i-lock"/></svg>Lockers</li>
-          <li><svg class="icon"><use href="#i-mail"/></svg>Mail handling</li>
-          <li><svg class="icon"><use href="#i-clock"/></svg>24/7 access</li>
-          <li><svg class="icon"><use href="#i-users"/></svg>Member events</li>
-        </ul>
-        <dl class="stats">
-          <div><dt>Desks</dt><dd data-count="120">120</dd></div>
-          <div><dt>Meeting rooms</dt><dd data-count="6">6</dd></div>
-          <div><dt>Event guests</dt><dd data-count="150" data-suffix="+">150+</dd></div>
-          <div><dt>Open</dt><dd>7 days</dd></div>
-        </dl>
+        <div class="spaces">
+          <a class="space reveal" href="register.html?package=Monthly">
+            <div class="space-img"><img src="assets/img/desk-focus.jpg" alt="Woman working at a desktop computer in a bright office" loading="lazy"><span class="chip"><svg class="icon"><use href="#i-desk"/></svg></span></div>
+            <div class="space-foot"><div><h3>Dedicated workstations</h3><small>For focused work</small></div><span class="round round-sm"><svg class="icon"><use href="#i-arrow"/></svg></span></div>
+          </a>
+          <a class="space reveal" href="register.html?package=Daily">
+            <div class="space-img"><img src="assets/img/space-desk.jpg" alt="People working at shared wooden desks in an open office" loading="lazy"><span class="chip"><svg class="icon"><use href="#i-users"/></svg></span></div>
+            <div class="space-foot"><div><h3>Shared workspace</h3><small>Flexible access</small></div><span class="round round-sm"><svg class="icon"><use href="#i-arrow"/></svg></span></div>
+          </a>
+          <a class="space reveal" href="register.html?package=Meeting%20room">
+            <div class="space-img"><img src="assets/img/space-meeting.jpg" alt="Meeting room with wooden slat walls and lime-green chairs" loading="lazy"><span class="chip"><svg class="icon"><use href="#i-screen"/></svg></span></div>
+            <div class="space-foot"><div><h3>Meeting &amp; training rooms</h3><small>Projector &amp; whiteboard</small></div><span class="round round-sm"><svg class="icon"><use href="#i-arrow"/></svg></span></div>
+          </a>
+          <a class="space reveal" href="register.html">
+            <div class="space-img"><img src="assets/img/community.jpg" alt="Four women laughing together on sofas in a lounge" loading="lazy"><span class="chip"><svg class="icon"><use href="#i-book"/></svg></span></div>
+            <div class="space-foot"><div><h3>Community</h3><small>Book club · Networking</small></div><span class="round round-sm"><svg class="icon"><use href="#i-arrow"/></svg></span></div>
+          </a>
+        </div>
       </div>
     </section>
 
@@ -172,84 +160,121 @@
     <section class="section" id="pricing">
       <div class="wrap">
         <header class="head reveal">
-          <span class="eyebrow">Pricing</span>
-          <h2>Simple <span class="accent">pricing.</span></h2>
+          <span class="eyebrow">Introductory pricing</span>
+          <h2>Pay for what <span class="accent">you use.</span></h2>
         </header>
         <div class="plans">
           <article class="plan reveal">
-            <h3>Day pass</h3>
-            <p class="price"><span>GH₵</span>150<small>/day</small></p>
+            <h3>Hourly</h3>
+            <p class="price"><span>GH₵</span>30<small>/hour</small></p>
             <ul class="ticks">
-              <li><svg class="icon"><use href="#i-check"/></svg>Any open desk</li>
-              <li><svg class="icon"><use href="#i-check"/></svg>Wi-Fi &amp; coffee</li>
-              <li><svg class="icon"><use href="#i-check"/></svg>8am – 9pm</li>
+              <li><svg class="icon"><use href="#i-check"/></svg>Shared workspace</li>
+              <li><svg class="icon"><use href="#i-check"/></svg>Internet &amp; backup power</li>
+              <li><svg class="icon"><use href="#i-check"/></svg>Coffee or tea</li>
             </ul>
-            <a class="btn btn-secondary btn-block" href="#visit" data-need="Day pass">Get a pass</a>
+            <a class="btn btn-secondary btn-block" href="https://wa.me/233543212835?text=Hi%20Malgu%21%20I%27d%20like%20to%20book%20an%20hourly%20pass%20%28GH%E2%82%B530/hour%29." target="_blank" rel="noopener">Book</a>
           </article>
           <article class="plan plan-feature reveal">
             <span class="badge">Most popular</span>
-            <h3>Flex desk</h3>
-            <p class="price"><span>GH₵</span>1,500<small>/month</small></p>
+            <h3>Daily</h3>
+            <p class="price"><span>GH₵</span>50<small>/day</small></p>
             <ul class="ticks">
-              <li><svg class="icon"><use href="#i-check"/></svg>Any open desk</li>
-              <li><svg class="icon"><use href="#i-check"/></svg>5 room hours</li>
-              <li><svg class="icon"><use href="#i-check"/></svg>Member events</li>
+              <li><svg class="icon"><use href="#i-check"/></svg>All day, 8am – 8pm</li>
+              <li><svg class="icon"><use href="#i-check"/></svg>Internet &amp; backup power</li>
+              <li><svg class="icon"><use href="#i-check"/></svg>Coffee or tea</li>
             </ul>
-            <a class="btn btn-primary btn-block" href="#visit" data-need="Flex desk">Join</a>
+            <a class="btn btn-primary btn-block" href="https://wa.me/233543212835?text=Hi%20Malgu%21%20I%27d%20like%20to%20book%20a%20daily%20pass%20%28GH%E2%82%B550/day%29." target="_blank" rel="noopener">Book</a>
           </article>
           <article class="plan reveal">
-            <h3>Fixed desk</h3>
-            <p class="price"><span>GH₵</span>2,500<small>/month</small></p>
+            <h3>Monthly</h3>
+            <p class="price"><span>GH₵</span>950<small>/month</small></p>
             <ul class="ticks">
-              <li><svg class="icon"><use href="#i-check"/></svg>Your own desk</li>
-              <li><svg class="icon"><use href="#i-check"/></svg>Locker &amp; 24/7</li>
-              <li><svg class="icon"><use href="#i-check"/></svg>10 room hours</li>
+              <li><svg class="icon"><use href="#i-check"/></svg>Every day, 8am – 8pm</li>
+              <li><svg class="icon"><use href="#i-check"/></svg>All member benefits</li>
+              <li><svg class="icon"><use href="#i-check"/></svg>Community activities</li>
             </ul>
-            <a class="btn btn-secondary btn-block" href="#visit" data-need="Fixed desk">Join</a>
+            <a class="btn btn-secondary btn-block" href="https://wa.me/233543212835?text=Hi%20Malgu%21%20I%27d%20like%20to%20book%20a%20monthly%20membership%20%28GH%E2%82%B5950/month%29." target="_blank" rel="noopener">Book</a>
           </article>
         </div>
-        <a class="plan-row reveal" href="#visit" data-need="Private office">
-          <span class="chip chip-soft"><svg class="icon"><use href="#i-door"/></svg></span>
-          <span class="plan-row-text"><b>Private offices</b><small>For teams. Priced on request.</small></span>
-          <span class="link">Talk to us <svg class="icon"><use href="#i-right"/></svg></span>
+        <a class="plan-row reveal" href="https://wa.me/233543212835?text=Hi%20Malgu%21%20I%27d%20like%20to%20book%20a%20meeting%20room." target="_blank" rel="noopener">
+          <span class="chip chip-soft"><svg class="icon"><use href="#i-screen"/></svg></span>
+          <span class="plan-row-text"><b>Meeting room</b><small>Price to be confirmed</small></span>
+          <span class="link">Book <svg class="icon"><use href="#i-right"/></svg></span>
         </a>
       </div>
     </section>
 
-    <!-- Visit -->
-    <section class="wrap" id="visit">
-      <div class="visit reveal">
-        <form class="visit-form" id="visitForm" novalidate>
-          <span class="eyebrow">Visit</span>
-          <h2>Come <span class="accent">see it.</span></h2>
-          <fieldset class="seg" aria-label="I'm interested in">
-            <label><input type="radio" name="need" value="Desk" checked><span>Desk</span></label>
-            <label><input type="radio" name="need" value="Private office"><span>Office</span></label>
-            <label><input type="radio" name="need" value="Meeting room"><span>Room</span></label>
-            <label><input type="radio" name="need" value="Event"><span>Event</span></label>
-          </fieldset>
-          <div class="row">
-            <label class="field"><span>Name</span><input name="name" autocomplete="name" required></label>
-            <label class="field"><span>Phone</span><input name="phone" type="tel" autocomplete="tel"></label>
+    <!-- Who it's for -->
+    <section class="section section-tight" id="who">
+      <div class="wrap">
+        <header class="head reveal">
+          <span class="eyebrow">Who it's for</span>
+          <h2>Made for <span class="accent">builders.</span></h2>
+        </header>
+        <ul class="who">
+          <li class="who-card reveal"><span class="chip"><svg class="icon"><use href="#i-home"/></svg></span><h3>Remote workers</h3><small>A professional place to work</small></li>
+          <li class="who-card reveal"><span class="chip"><svg class="icon"><use href="#i-laptop"/></svg></span><h3>Freelancers</h3><small>Internet and power you can count on</small></li>
+          <li class="who-card who-card-hot reveal"><span class="chip"><svg class="icon"><use href="#i-rocket"/></svg></span><h3>Startup founders</h3><small>An affordable base</small></li>
+          <li class="who-card reveal"><span class="chip"><svg class="icon"><use href="#i-book"/></svg></span><h3>Students &amp; researchers</h3><small>Quiet space to study</small></li>
+          <li class="who-card reveal"><span class="chip"><svg class="icon"><use href="#i-brief"/></svg></span><h3>Young professionals</h3><small>A productive community</small></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Why Malgu -->
+    <section class="wrap" id="why">
+      <div class="dark reveal">
+        <div class="dark-glow" aria-hidden="true"></div>
+        <header class="head head-left">
+          <span class="eyebrow eyebrow-dark">Why Malgu?</span>
+          <h2>Built for focus.<br><span class="accent">Made for community.</span></h2>
+        </header>
+        <ul class="perks">
+          <li><svg class="icon"><use href="#i-wifi"/></svg>Reliable internet</li>
+          <li><svg class="icon"><use href="#i-bolt"/></svg>Backup electricity</li>
+          <li><svg class="icon"><use href="#i-snow"/></svg>Cooling systems</li>
+          <li><svg class="icon"><use href="#i-quiet"/></svg>Quiet &amp; professional</li>
+          <li><svg class="icon"><use href="#i-coffee"/></svg>Beverage station</li>
+          <li><svg class="icon"><use href="#i-print"/></svg>Printing</li>
+          <li><svg class="icon"><use href="#i-handshake"/></svg>Accountability buddies</li>
+          <li><svg class="icon"><use href="#i-tag"/></svg>Flexible packages</li>
+        </ul>
+        <dl class="stats">
+          <div><dt>Open</dt><dd>7 days</dd></div>
+          <div><dt>Hours</dt><dd>8 – 8</dd></div>
+          <div><dt>From</dt><dd>GH₵30</dd></div>
+          <div><dt>Location</dt><dd>Tamale</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Location -->
+    <section class="section" id="location">
+      <div class="wrap">
+        <div class="visit reveal">
+          <div class="visit-form">
+            <span class="eyebrow">Location</span>
+            <h2>Come <span class="accent">find us.</span></h2>
+            <div class="info-list">
+              <p><svg class="icon"><use href="#i-pin"/></svg>Tamale, Northern Region, Ghana</p>
+              <p><svg class="icon"><use href="#i-clock"/></svg>Mon–Sun · 8am – 8pm</p>
+              <p><svg class="icon"><use href="#i-phone"/></svg><a href="tel:+233543212835">054 321 2835</a></p>
+              <p><svg class="icon"><use href="#i-mail"/></svg><a href="mailto:malgucoworkingspace@gmail.com">malgucoworkingspace@gmail.com</a></p>
+            </div>
+            <div class="info-actions">
+              <!-- TODO: point the map and directions at the exact address or Google Maps pin -->
+              <a class="btn btn-primary" href="https://www.google.com/maps/dir/?api=1&destination=Tamale%2C%20Northern%20Region%2C%20Ghana" target="_blank" rel="noopener"><svg class="icon"><use href="#i-route"/></svg>Get directions</a>
+              <a class="btn btn-secondary" href="https://wa.me/233543212835" target="_blank" rel="noopener"><svg class="icon"><use href="#i-chat"/></svg>WhatsApp us</a>
+            </div>
           </div>
-          <label class="field"><span>Email</span><input name="email" type="email" autocomplete="email" required></label>
-          <label class="field"><span>Preferred day</span><input name="date" type="date"></label>
-          <p class="form-error" id="formError" role="alert" hidden></p>
-          <button class="btn btn-primary btn-block" type="submit">Request a tour <svg class="icon"><use href="#i-right"/></svg></button>
-        </form>
-        <div class="visit-media">
-          <img src="assets/img/visit.jpg" alt="Colleagues chatting in a bright café-style workspace" loading="lazy">
-          <div class="glass-card">
-            <p><svg class="icon"><use href="#i-pin"/></svg>East Legon, Accra</p>
-            <p><svg class="icon"><use href="#i-clock"/></svg>Mon–Fri 8–9 · Sat–Sun 10–4</p>
-            <p><svg class="icon"><use href="#i-phone"/></svg><a href="tel:+233000000000">+233 00 000 0000</a></p>
+          <div class="visit-media map">
+            <iframe src="https://maps.google.com/maps?q=Tamale%2C%20Northern%20Region%2C%20Ghana&z=13&output=embed" title="Map showing Malgu Co-working Space in Tamale" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
           </div>
         </div>
       </div>
     </section>
-
     <!-- FAQ -->
-    <section class="section" id="faq">
+    <section class="section section-tight" id="faq">
       <div class="wrap wrap-narrow">
         <header class="head reveal">
           <span class="eyebrow">FAQ</span>
@@ -257,24 +282,36 @@
         </header>
         <div class="faq reveal">
           <details>
-            <summary>Can I try it first?<span class="plus"><svg class="icon"><use href="#i-plus"/></svg></span></summary>
-            <p>Yes. Grab a day pass, or book a free tour.</p>
+            <summary>Is Malgu open yet?<span class="plus"><svg class="icon"><use href="#i-plus"/></svg></span></summary>
+            <p>We're getting ready to open. Register your interest and you'll be among the first to know, with an early-member offer.</p>
           </details>
           <details>
-            <summary>Do I need a membership to book a room?<span class="plus"><svg class="icon"><use href="#i-plus"/></svg></span></summary>
-            <p>No. Anyone can book a meeting room by the hour.</p>
+            <summary>Do I need a membership?<span class="plus"><svg class="icon"><use href="#i-plus"/></svg></span></summary>
+            <p>No. Pay GH₵30 an hour or GH₵50 a day. If you come often, the monthly plan is GH₵950.</p>
+          </details>
+          <details>
+            <summary>What are the opening hours?<span class="plus"><svg class="icon"><use href="#i-plus"/></svg></span></summary>
+            <p>Monday to Sunday, 8am to 8pm.</p>
           </details>
           <details>
             <summary>What if the power goes out?<span class="plus"><svg class="icon"><use href="#i-plus"/></svg></span></summary>
-            <p>Backup power and a second internet line keep you working.</p>
+            <p>Backup power keeps the lights and the internet on, so you can keep working.</p>
           </details>
           <details>
-            <summary>Is there parking?<span class="plus"><svg class="icon"><use href="#i-plus"/></svg></span></summary>
-            <p>Yes, free on-site parking for members and guests.</p>
+            <summary>What's included?<span class="plus"><svg class="icon"><use href="#i-plus"/></svg></span></summary>
+            <p>Internet, backup power, cooling, a beverage station and printing facilities. Monthly members also get community activities.</p>
           </details>
           <details>
-            <summary>Can I use the address for my business?<span class="plus"><svg class="icon"><use href="#i-plus"/></svg></span></summary>
-            <p>Yes. Business address and mail handling are available on any plan.</p>
+            <summary>Can I book a meeting or training room?<span class="plus"><svg class="icon"><use href="#i-plus"/></svg></span></summary>
+            <p>Yes. Rooms come with a projector and whiteboard. Prices are coming soon, so message us on WhatsApp to book.</p>
+          </details>
+          <details>
+            <summary>Is it good for students?<span class="plus"><svg class="icon"><use href="#i-plus"/></svg></span></summary>
+            <p>Yes. It's a quiet, cool place to study, research or prepare for exams.</p>
+          </details>
+          <details>
+            <summary>How do I book?<span class="plus"><svg class="icon"><use href="#i-plus"/></svg></span></summary>
+            <p>Tap Book on any package, or WhatsApp us on 054 321 2835.</p>
           </details>
         </div>
       </div>
@@ -283,32 +320,37 @@
 
   <footer class="footer">
     <div class="wrap footer-cta reveal">
-      <h2>Your desk is <span class="accent">waiting.</span></h2>
-      <a class="btn btn-primary" href="#visit">Book a tour <svg class="icon"><use href="#i-right"/></svg></a>
+      <h2>Turn potential <span class="accent">into impact.</span></h2>
+      <a class="btn btn-primary" href="register.html">Join the community <svg class="icon"><use href="#i-right"/></svg></a>
     </div>
     <div class="wrap footer-inner">
       <div class="footer-brand">
-        <a class="brand" href="#top"><img src="assets/logo-white.svg" alt="Malgu Coworking Space" width="177" height="44"></a>
-        <a class="footer-mail" href="mailto:hello@malgu.space">hello@malgu.space</a>
+        <a class="brand" href="index.html"><img src="assets/logo-white.svg" alt="Malgu Co-working Space" width="177" height="44"></a>
+        <a class="footer-mail" href="mailto:malgucoworkingspace@gmail.com">malgucoworkingspace@gmail.com</a>
       </div>
       <nav class="footer-links" aria-label="Footer">
-        <a href="#spaces">Spaces</a>
-        <a href="#pricing">Pricing</a>
-        <a href="#visit">Visit</a>
-        <a href="#faq">FAQ</a>
+        <a href="index.html">Home</a>
+        <a href="register.html#about">About</a>
+        <a href="index.html#services">Services</a>
+        <a href="index.html#pricing">Pricing</a>
+        <a href="index.html#faq">FAQ</a>
+        <a href="index.html#location">Location</a>
       </nav>
       <div class="social">
+        <!-- TODO: replace # with the real profile links -->
+        <a class="icon-btn" href="#" aria-label="Facebook"><svg class="icon"><use href="#i-fb"/></svg></a>
         <a class="icon-btn" href="#" aria-label="Instagram"><svg class="icon"><use href="#i-ig"/></svg></a>
         <a class="icon-btn" href="#" aria-label="LinkedIn"><svg class="icon"><use href="#i-in"/></svg></a>
-        <a class="icon-btn" href="#" aria-label="X"><svg class="icon"><use href="#i-x-logo"/></svg></a>
+        <a class="icon-btn" href="https://wa.me/233543212835" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="icon"><use href="#i-chat"/></svg></a>
       </div>
     </div>
     <div class="wrap footer-base">
-      <small>© <span id="year">2026</span> Malgu Coworking Space</small>
-      <small><a href="#">Privacy</a></small>
+      <small>© <span id="year">2026</span> Malgu Co-working Space · Tamale</small>
+      <small>Work happy. Dream big.</small>
     </div>
   </footer>
 
+  <a class="wa-float" href="https://wa.me/233543212835" target="_blank" rel="noopener" aria-label="Chat with Malgu on WhatsApp"><svg class="icon"><use href="#i-chat"/></svg></a>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 </body>
 </html>

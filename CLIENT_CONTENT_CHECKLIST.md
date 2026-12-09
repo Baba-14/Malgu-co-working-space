@@ -1,122 +1,48 @@
-# Malgu Space website: what we need from you
+# Malgu website: what we still need from you
 
-The website design is ready. Right now it uses sample text and stock photos. Please send the items below so we can replace them with your real details.
-
-Where the site already has a sample answer, it's shown in *italics*. If the sample is correct, just reply "keep". If not, send the right one.
-
-Short answers work best. The design is minimal on purpose.
+The website is built and uses your real prices, contact details and copy. The items below are still missing or need your confirmation. Short answers are fine.
 
 ---
 
-## 1. Brand
+## 1. Most important
 
-- [ ] **Logo**: SVG or PNG on a transparent background. If you don't have a logo yet, tell us and we'll keep the simple mark we designed.
-- [ ] **Brand colours**: hex codes if you have them. *Currently forest green and lime.*
-- [ ] **Business name**, exactly as it should appear. *Currently "Malgu Space".*
-- [ ] **Tagline**, one line, optional.
+- [ ] **Photos of the real space.** All the photos on the site are currently stock images. We need:
+  - 1 wide photo of the main work area, for the top of the home page
+  - 1 photo each of the shared desks, a dedicated desk, the meeting room and the lounge
+  - 3–4 photos of people working, meeting or relaxing
+  - 1 photo of the entrance or the building from outside
 
-## 2. Photos (most important)
+  Phone photos are fine if they're taken in daylight. Please send the original files, not ones forwarded through WhatsApp, because WhatsApp shrinks them.
+- [ ] **Exact location**: a Google Maps pin, or an address with a landmark. The map and the "Get directions" button currently only point to Tamale.
+- [ ] **Opening status**: is Malgu open now? If not, what's the expected opening date?
+- [ ] **Early-member offer**: what do people get for registering early? For example "first week free" or "20% off the first month".
+- [ ] **Google Sheet for registrations**: follow `google-sheet/SETUP.md`, then send us the web app link.
 
-Real photos of your space will make the biggest difference to the site.
+## 2. Please confirm
 
-- [ ] **1 main photo** for the top of the page. It should be wide (landscape), bright, and show the main work area.
-- [ ] **1 photo for each space**: open desks, private office, meeting room, event space.
-- [ ] **3–4 photos** of people working, meeting or relaxing in the space.
-- [ ] **1 photo** of the entrance or the building from outside.
+- [ ] **Prices**: GH₵30 an hour, GH₵50 a day, GH₵950 a month. Note that the business plan says GH₵20 an hour.
+- [ ] **Meeting room price.** It's currently shown as "to be confirmed".
+- [ ] **Opening hours**: Monday to Sunday, 8am to 8pm.
+- [ ] **Founder's name on the About page** (Latifatu Mohammed): is it OK to show it publicly?
+- [ ] **Student or NGO discount**: do you want to offer one? The business plan recommends it.
 
-Please send the original full-size files, not screenshots or photos taken from WhatsApp. Phone photos are fine if they're taken in daylight. Each file should be at least 2000px wide.
+## 3. Links
 
-## 3. Headline
+- [ ] **Facebook** page link
+- [ ] **Instagram** profile link
+- [ ] **LinkedIn** page link
+- [ ] **Domain name**, if you have one (for example malgu.com.gh). We need it to finish setting up WhatsApp link previews.
 
-- [ ] **Main headline**, around 6 words. *Currently "A calmer place to do great work."*
-- [ ] **3 short highlights**. *Currently Fibre Wi-Fi · Backup power · Open 7 days.*
+## 4. FAQ
 
-## 4. Spaces you offer
+Please check these answers and add any questions people often ask you:
 
-Tick each one you offer and fill in the details:
-
-| Space | Offer it? | Capacity | How people book it (day / week / month / hour) |
-|---|---|---|---|
-| Open / hot desk | ☐ | | |
-| Fixed / dedicated desk | ☐ | | |
-| Private office | ☐ | *Teams of 2–8?* | |
-| Meeting room | ☐ | | *By the hour?* |
-| Event space | ☐ | *Up to how many guests?* | |
-| Anything else (podcast room, phone booths…) | ☐ | | |
-
-## 5. Prices
-
-Please give each price in GH₵, and tell us whether prices include VAT.
-
-| Plan | Price | What's included (2–3 short points) |
-|---|---|---|
-| Day pass | *GH₵150 / day* | *Any open desk, Wi-Fi and coffee, 8am–9pm* |
-| Flex desk | *GH₵1,500 / month* | *Any open desk, 5 meeting room hours, member events* |
-| Fixed desk | *GH₵2,500 / month* | *Your own desk, locker and 24/7 access, 10 room hours* |
-| Private office | *On request* | |
-| Meeting room | | |
-| Event space | | |
-
-- [ ] **Most popular plan**: which one should we highlight? *Currently Flex desk.*
-- [ ] **Discounts**: any for students, weekly or yearly plans?
-
-## 6. What's included
-
-Tick everything members get:
-
-- [ ] Fibre Wi-Fi
-- [ ] Backup power (generator or solar)
-- [ ] Coffee and tea
-- [ ] Printing
-- [ ] Lockers
-- [ ] Mail handling or business address
-- [ ] 24/7 access (for which plans?)
-- [ ] Member events
-- [ ] Parking
-- [ ] Air conditioning
-- [ ] Kitchen
-- [ ] Other:
-
-## 7. Numbers
-
-These appear as large figures on the site, so they need to be accurate.
-
-- [ ] **Number of desks**: *currently 120*
-- [ ] **Number of meeting rooms**: *currently 6*
-- [ ] **Maximum event guests**: *currently 150+*
-- [ ] **Days open per week**: *currently 7*
-
-## 8. Location and contact
-
-- [ ] **Full address**, plus a landmark (for example "next to …"). *Currently East Legon, Accra.*
-- [ ] **Google Maps link** to the building.
-- [ ] **Opening hours**: *currently Mon–Fri 8am–9pm, Sat–Sun 10am–4pm*
-- [ ] **Phone number**, and whether it's also on WhatsApp.
-- [ ] **Email address** for enquiries. *Tour requests will go here.*
-- [ ] **Social media links**: Instagram, LinkedIn, X, TikTok, Facebook.
-
-## 9. Bookings
-
-- [ ] **Where tour requests should go**: email, WhatsApp, or both?
-- [ ] **Online booking tool**: do you use one (for example Spacebring, Nexudus or Calendly)? If so, please send the link.
-- [ ] **Free tours**: can people book a free tour or a free trial day?
-
-## 10. Frequently asked questions
-
-Please answer, or correct, these questions. Add any others that customers often ask.
-
-1. Can I try it first? *Yes, with a day pass or a free tour.*
-2. Do I need a membership to book a meeting room? *No.*
-3. What happens if the power goes out? *Backup power and a second internet line.*
-4. Is there parking? *Yes, free on site.*
-5. Can I use the address for my business? *Yes, on any plan.*
-6. Your own questions:
-
-## 11. Website basics
-
-- [ ] **Domain name**, if you have one (for example malgu.space).
-- [ ] **Privacy policy** or terms, if you have them. We can write a simple one if you don't.
-
----
-
-You don't have to send everything at once. Sections 2 (photos), 5 (prices) and 8 (contact) are the most important to start with.
+1. Is Malgu open yet? *We're getting ready to open…*
+2. Do I need a membership? *No, you can pay by the hour or by the day.*
+3. What are the opening hours? *Monday to Sunday, 8am to 8pm.*
+4. What if the power goes out? *Backup power keeps the lights and the internet on.*
+5. What's included? *Internet, backup power, cooling, a beverage station and printing facilities.*
+6. Can I book a meeting or training room? *Yes. Prices are coming soon.*
+7. Is it good for students? *Yes.*
+8. How do I book? *Tap Book, or message us on WhatsApp.*
+9. Your own questions, for example about parking, bringing guests or printing costs.
